@@ -173,6 +173,8 @@ jobs:
             ref: dev
           - repo: bulla-network-subgraph
             ref: main
+          - repo: bulla-analytics
+            ref: master
     name: notify ${{ matrix.repo }}
     steps:
       - name: Mint a bulla-registry-notify token
