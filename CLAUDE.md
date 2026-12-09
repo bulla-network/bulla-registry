@@ -35,6 +35,7 @@ bulla-contracts-v2/              # V2 contracts
   typechain/                     # TypeChain generated types
   skills/
     create-invoice.md            # Create an on-chain invoice using the BullaInvoice controller contract.
+    mark-paid.md                 # Mark an open invoice or FrendLend loan as paid when the creditor was paid outside the contract.
     offer-frendlend.md           # Create a peer-to-peer loan offer using the BullaFrendLendV2 controller.
     pay-invoice.md               # Pay an existing on-chain invoice.
 
